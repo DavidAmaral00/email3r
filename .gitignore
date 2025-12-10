@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+email_assistant_env/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Tokens and credentials
+token.pickle
+credentials.json
